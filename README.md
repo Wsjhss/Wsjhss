@@ -28,10 +28,10 @@ Welcome to my GitHub profile!
 - 🌹 Favorite game: currently the Hades & Hades 2 franchise
 
 ## 🔦 Tech Stack
-- Programming: Python, Java, C#, C++, C, JavaScript, HTML/CSS, Bash, SQL, Gherkin
-- Data/ML: TensorFlow, Keras, scikit-learn, MLflow, PySpark, Databricks, Snowflake, Jupyter
-- Game/Design: Unity, Blender, FreeCAD, Blockbench, Figma
-- Tools: Git, GitHub, GitLab, VS Code, IntelliJ, Eclipse, Confluence, Teams
+- Programming: Python, Java, C#, C++, C, React, JavaScript/Typescript, HTML/CSS, Bash, SQL, Gherkin
+- Data & ML: TensorFlow, Keras, scikit-learn, MLflow, PySpark, Databricks, Snowflake, Jupyter
+- Game & Design: Unity, Unreal engine, Godot, Blender, FreeCAD, Blockbench, Figma, Photoshop
+- Dev Tools: Git, GitHub, GitLab, VS Code, IntelliJ, Eclipse, Confluence
 
 ## ✨ Projects and Contributions
 ### 📊 ML and Data 
@@ -48,12 +48,12 @@ Welcome to my GitHub profile!
 
 ### 🕺 Game Development
 
+- [❤️Heartfall—A Tale in Three Lives](https://store.steampowered.com/app/5257930/Heartfall_A_Tale_in_Three_Lives/): A large-scale collaborative RPG, with 500+ positive reviews on Steam!
 - <a href="https://isjasz.itch.io/justice-is-blank">Justice is [BLANK]</a>: a Mad Libs-style arcade game where players play as an ant attorney and craft absurd sentences to defend clients. Ranked top 10% overall among 10.5K GTMK Game Jam entries and top 0.7% in Artwork.
 - [Pose Pose Execution](https://flyingsheep22.itch.io/pose-pose-execution): a 1v1 strategy dance battle game created under 10 weeks that won the **Best User Experience** and **Audience's Choice** Awards out of 20+ entries in the **Ubisoft Game Lab Competition 2026**.
 - [Underfished](https://averageosiris.itch.io/underfished): a 3D horror fishing game that won the **Best Game Award** at the CodeJam 15 Hackathon.
 - [Pas de Deux: The Chaos Ballet](https://typh0n4.itch.io/pas-de-deux-the-chaos-ballet): a cooperative rhythm game created under 10 weeks that won the **Jury's Special Award** for "Most Fun and Enjoyable Game" out of 26 entries in the **Ubisoft Game Lab Competition 2025**.
 - [proDUCKtive](https://devpost.com/software/producktive?ref_content=my-projects-tab&ref_feature=my_projects): a desktop overlay companion (the duck you see on my profile🦆) that tracks tasks, handles Pomodoro sessions, and periodically provides self-care reminders.
-- 🏜️WIP: Currently organizing and developing a large-scale collaborative RPG, coordinating application-based teams from the community.
 
 View all the games I've contributed to on my [Itch.io](https://isjasz.itch.io/) page!
 
