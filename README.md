@@ -28,7 +28,7 @@ Welcome to my GitHub profile!
 - 🌹 Favorite game: currently the Hades & Hades 2 franchise
 
 ## 🔦 Tech Stack
-- Programming: Python, Java, C#, C++, C, React, JavaScript/TypeScript, HTML/CSS, SQL, Bash, Gherkin
+- Programming: Python, Java, C#, C++, Blueprint, C, React, JavaScript/TypeScript, HTML/CSS, SQL, Bash, Gherkin
 - Data/ML: Databricks, Snowflake, Jupyter, TensorFlow, Keras, scikit-learn, MLflow, PySpark
 - Game/Design: Unity, Unreal engine, Godot, Blender, FreeCAD, Blockbench, Figma, Photoshop, GLSL and OpenGL with Python
 - Tools: Git, GitHub, GitLab, Docker, VS Code, IntelliJ, Eclipse, Confluence
